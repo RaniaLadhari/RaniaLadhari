@@ -80,10 +80,10 @@ Application Android de réservation de taxi avec synchronisation des données en
 </td>
 <td width="50%" valign="top">
 
-### STM32 PWM & conception VHDL
-Génération de signaux PWM par timers STM32 (simulation Proteus, test sur carte) et modules numériques VHDL avec testbenchs.
+### Station de surveillance temps réel
+Système temps réel à 7 tâches FreeRTOS sur ESP32 : détection de chute à 100 Hz, machine à états d'alerte, watchdog et pilotage à distance via MQTT (simulé sur Wokwi).
 
-`C` `STM32` `VHDL` `ModelSim`
+`C/C++` `ESP32` `FreeRTOS` `MQTT`
 
 </td>
 </tr>
