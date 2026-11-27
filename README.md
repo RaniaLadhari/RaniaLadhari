@@ -19,7 +19,7 @@
 
 - **Actuellement** : approfondissement de l'IA embarquée (YOLO, optimisation NCNN sur Raspberry Pi)
 - **Expérience** : stages chez **COFAT** (supervision de maintenance industrielle) et **Câbval Tunisie** (tests automatisés de faisceaux électriques)
-- **Certification** : Cisco Networking Academy, *IoT industriel et systèmes de contrôle dans la fabrication* (2026)
+- **Certification** : Cisco Networking Academy, *IoT industriel et systèmes de contrôle dans la fabrication* (2026)/Bootcamp Digital Skills & Generative AI / Introduction to Data and Data Science, 365 Data Science (2026) / JavaScript Essentials 1, Cisco Networking Academy (2026) /JavaScript Essentials 2, Cisco Networking Academy (2026) / Python Essentials 2, Cisco Networking Academy (2026) / Data Science Essentials with Python, Cisco Networking Academy (2026) 
 - **Langues** : Arabe · Français · Anglais · Allemand (notions)
 
 ---
